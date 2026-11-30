@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muṇḍaka 2.1: All This Is the Puruṣa — Muṇḍaka Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Muṇḍaka Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Muṇḍaka</span><span class="bl-mr lang-mr">मुण्डक</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Muṇḍaka 2.1: All This Is the Puruṣa</span><span class="bl-mr lang-mr">मुण्डक 2.1: हे सर्व पुरुषच आहे</span></span>
+</div>
+<h1><span class="bl-en lang-en">Muṇḍaka 2.1: All This Is the Puruṣa</span><span class="bl-mr lang-mr">मुण्डक 2.1: हे सर्व पुरुषच आहे</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयमुण्डके प्रथमः खण्डः</div>
+<p class="meta">From the Imperishable, the whole world · Mantras 2.1.1–2.1.10 mantras</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Second Muṇḍaka opens with a solemn assurance — &#x27;this is the truth&#x27; (tad etat satyam) — and its first khaṇḍa is a great emanation hymn. As from a blazing fire sparks of like nature fly forth in thousands, so from the Imperishable manifold beings are born, and into it they return (2.1.1). From him are born prāṇa, mind, all the senses, ether, air, fire, water and the earth that bears all (2.1.3).</p><p>The hymn then takes cosmic form: the Puruṣa&#x27;s head is fire, his eyes the sun and moon, his breath the wind, his feet the earth (2.1.4); from him come the Ṛig, Yajus and Sāma verses, initiation, sacrifice, the year, the worlds. The khaṇḍa closes by gathering everything back into the one: &#x27;the Puruṣa alone is all this — action, austerity, Brahman, the supreme Immortal&#x27; (puruṣa evedaṁ viśvam, 2.1.10).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>द्वितीय मुण्डक गंभीर आश्वासनाने सुरुवात होते — &#x27;हेच सत्य&#x27; (तदेतत् सत्यम्) — आणि त्याचा पहिला खण्ड एक महान सृष्टिनिर्गमस्तोत्र आहे. ज्याप्रमाणे जळत्या अग्नीपासून त्याच्याच स्वभावाच्या ठिणग्या हजारोंनी बाहेर उडतात, त्याप्रमाणे अक्षरापासून नानाविध भूते जन्माला येतात आणि त्यातच परत जातात (2.1.1). त्याच्यापासून प्राण, मन, सर्व इंद्रिये, आकाश, वायू, अग्नी, जल आणि सर्वांना धारण करणारी पृथ्वी जन्माला येतात (2.1.3).</p><p>मग स्तोत्र विश्वरूप धारण करते: पुरुषाचे मस्तक अग्नी, त्याचे डोळे सूर्य व चंद्र, त्याचा श्वास वायू, त्याचे पाय पृथ्वी (2.1.4); त्याच्यापासून ऋक्, यजुस् व साम मंत्र, दीक्षा, यज्ञ, संवत्सर, लोक येतात. खण्ड सर्व काही पुन्हा एकात गोळा करून संपतो: &#x27;पुरुषच हे सर्व आहे — कर्म, तपस्, ब्रह्म, परम अमृत&#x27; (पुरुष एवेदं विश्वम्, 2.1.10).</p></div>
+<ul class="themes lang-en"><li>&#x27;This is the truth&#x27;: the emanation begins (2.1.1)</li><li>Sparks from the fire — beings born and returning (2.1.1)</li><li>Prāṇa, mind, senses and elements from the akṣara (2.1.3)</li><li>The cosmic Puruṣa: sun and moon his eyes (2.1.4)</li><li>Vedas, sacrifice and worlds from him (2.1.5–9)</li><li>&#x27;The Puruṣa alone is all this&#x27; (2.1.10)</li></ul><ul class="themes lang-mr"><li>&#x27;हेच सत्य&#x27;: सृष्टिनिर्गमाची सुरुवात (2.1.1)</li><li>अग्नीपासून ठिणग्या — भूतांचा जन्म व परतणे (2.1.1)</li><li>अक्षरापासून प्राण, मन, इंद्रिये व भूते (2.1.3)</li><li>विश्वपुरुष: सूर्य व चंद्र त्याचे डोळे (2.1.4)</li><li>त्याच्यापासून वेद, यज्ञ व लोक (2.1.5–9)</li><li>&#x27;पुरुषच हे सर्व आहे&#x27; (2.1.10)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="32"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="32" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.1</span><span class="bl-mr lang-mr">मंत्र 2.1.1</span></span>
+  <span><span class="deva verse-first">तदेतत्सत्यं यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाःसहस्रशः प्रभवन्ते सरूपाः। तथाक्षराद्विविधाः सोम्य भावाः प्रजायन्ते तत्र चैवापि यन्ति॥2.1.1॥</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.2</span><span class="bl-mr lang-mr">मंत्र 2.1.2</span></span>
+  <span><span class="deva verse-first">दिव्यो ह्यमूर्तः पुरुषः सबाह्याभ्यन्तरो ह्यजः अप्राणो ह्यमनाः शुभ्रो ह्यक्षरात्परतः परः॥2.1.2॥</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.3</span><span class="bl-mr lang-mr">मंत्र 2.1.3</span></span>
+  <span><span class="deva verse-first">एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च। स्वं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी॥2.1.3॥</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.4</span><span class="bl-mr lang-mr">मंत्र 2.1.4</span></span>
+  <span><span class="deva verse-first">अग्निर्मूर्धा चक्षुषी चन्द्रसूर्यौ दिशः श्रोत्रे वाग्विवृताश्च वेदाः। वायुः प्राणो हृदयं विश्वमस्य पद्भ्यां पृथिवी ह्येष सर्वभूतान्तरात्मा॥2.1.4॥</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.5</span><span class="bl-mr lang-mr">मंत्र 2.1.5</span></span>
+  <span><span class="deva verse-first">तस्मादग्निः समिधो यस्य सूर्यः सोमात्पर्जन्य ओषधयः पृथिव्याम्। पुमान्रेतः सिञ्चति योषितायां बह्वीः प्रजाः पुरुषात्सम्प्रसूताः॥2.1.5॥</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.6</span><span class="bl-mr lang-mr">मंत्र 2.1.6</span></span>
+  <span><span class="deva verse-first">तस्माद्दृचः साम यजूंषि दीक्षा यज्ञाश्च सर्वे क्रतवो दक्षिणाश्च। संवत्सरश्च यजमानश्च लोकाः सोमो यत्र पवते यत्र सूर्यः॥2.1.6॥</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.7</span><span class="bl-mr lang-mr">मंत्र 2.1.7</span></span>
+  <span><span class="deva verse-first">तस्माच्च देवा बहुधा सम्प्रसूताः साध्या मनुष्याः पशवो वयांसि। प्राणापानौ व्रीहियवौ तपश्च श्रद्धा सत्यं ब्रह्मचर्यं विधिश्च॥2.1.7॥</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.8</span><span class="bl-mr lang-mr">मंत्र 2.1.8</span></span>
+  <span><span class="deva verse-first">सप्त प्राणाः प्रभवन्ति तस्मात्सप्तार्चिषः समिधः सप्त होमाः। सप्त इमे लोका येषु चरन्ति प्राणा गुहाशया निहिताः सप्त सप्त॥2.1.8॥</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.9</span><span class="bl-mr lang-mr">मंत्र 2.1.9</span></span>
+  <span><span class="deva verse-first">अतः समुद्रा गिरयश्च सर्वेस्मात्स्यन्दन्ते सिन्धवः सर्वरूपाः। अतश्च सर्वा ओषधयो रसश्च येनैष भूतैस्तिष्ठते ह्यन्तरात्मा॥2.1.9॥</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1.10</span><span class="bl-mr lang-mr">मंत्र 2.1.10</span></span>
+  <span><span class="deva verse-first">पुरुष एवेदं विश्वं कर्म तपो ब्रह्म परामृतम्। एतद्यो वेद निहितं गुहायां सोविद्याग्रन्थिं विकिरतीह सोम्य॥2.1.10॥</span></span>
+</a>
+<div class="pagenav"><a href="../mundaka-02/index.html"><div class="lbl">&larr; Previous kha&#x1e47;&#x1e0d;a</div><div>The Fragile Boats of Ritual</div></a><a class="next" href="../mundaka-04/index.html"><div class="lbl">Next kha&#x1e47;&#x1e0d;a &rarr;</div><div>The Bow of Om</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Muṇḍaka Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">मुण्डक उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mundaka-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Muṇḍaka 2.1.8 — All This Is the Puruṣa: “सप्त प्राणाः प्रभवन्ति तस्मात्सप्तार्चिषः समिधः सप्त होमाः। सप्त इमे लोका येषु चरन्ति प्राणा…” — English and Marathi translation, word-by-word analysis and commentary. Muṇḍaka Upaniṣad Study.">
+<title>Muṇḍaka 2.1.8 — All This Is the Puruṣa</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Muṇḍaka Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Muṇḍaka</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">All This Is the Puruṣa</a><span>&rsaquo;</span>
+  <span class="here">Mantra 2.1.8</span>
+</div>
+<h1>Mantra 2.1.8</h1>
+<p class="meta">Mu&#x1e47;&#x1e0d;aka 2.1: All This Is the Puruṣa &middot; द्वितीयमुण्डके प्रथमः खण्डः &middot; Mantra 30 of 64</p>
+<p class="chandas">Form &middot; padya (verse) &middot; Triṣṭubh–jagatī range (upajāti type) — hemistichs of 21, 24 syllables (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">सप्त प्राणाः प्रभवन्ति तस्मात्सप्तार्चिषः समिधः सप्त होमाः। सप्त इमे लोका येषु चरन्ति प्राणा गुहाशया निहिताः सप्त सप्त॥2.1.8॥</div>
+  <div class="verse-iast">sapta prāṇāḥ prabhavanti tasmāt saptārciṣaḥ samidhaḥ sapta homāḥ · sapta ime lokā yeṣu caranti prāṇā guhāśayā nihitāḥ sapta sapta || 2.1.8 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सप्त प्राणाः प्रभवन्ति तस्मात्-सप्त-अर्चिषः समिधः सप्त होमाः । सप्त इमे लोकाः येषु चरन्ति प्राणाः गुहा-शयाः निहिताः सप्त सप्त ॥</div><div class="vig-iast">sapta prāṇāḥ prabhavanti tasmāt-sapta-arciṣaḥ samidhaḥ sapta homāḥ · sapta ime lokāḥ yeṣu caranti prāṇāḥ guhā-śayāḥ nihitāḥ sapta sapta</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तस्मात् सप्त प्राणाः प्रभवन्ति । सप्त अर्चिषः सप्त समिधः सप्त होमाः (प्रभवन्ति) । इमे सप्त लोकाः (सन्ति), येषु गुहाशयाः निहिताः प्राणाः सप्त सप्त चरन्ति ॥</div><div class="vig-iast">tasmāt sapta prāṇāḥ prabhavanti | sapta arciṣaḥ sapta samidhaḥ sapta homāḥ (prabhavanti) | ime sapta lokāḥ (santi), yeṣu guhāśayāḥ nihitāḥ prāṇāḥ sapta sapta caranti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>From Him spring the seven prāṇas (the sense-powers); the seven flames, the seven fuels, the seven oblations. These seven are the worlds in which the prāṇas move — resting in the cave, deposited seven by seven (in every being).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याच्यापासून सात प्राण (इंद्रियशक्ती) उत्पन्न होतात; सात ज्वाला, सात समिधा, सात होम. हे सात लोक ज्यांच्यामध्ये गुहेत वास्तव्य करणारे प्राण संचार करतात — (प्रत्येक प्राण्यात) सात-सात असे स्थापित केलेले.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>सप्त शीर्षण्याः प्राणास्तस्मादेव पुरुषात्प्रभवन्ति। तेषां च सप्तार्चिषो दीप्तयः स्वविषयावद्योतनानि। तथा सप्त समिधः सप्त विषयाः; विषयैर्हि समिध्यन्ते प्राणाः। सप्त होमास्तद्विषयविज्ञानानि “यदस्य विज्ञानं तज्जुहोति” (महानारा.25/1) इति श्रुत्यन्तरात्। किं च सप्तेमे लोका इन्द्रियस्थानानि येषु चरन्ति सञ्चरन्ति प्राणाः। प्राणा येषु चरन्तीति प्राणानां विशेषणमिदं प्राणापानादिनिवृत्यर्थम्। गुहायां शरीरे हृदये वा स्वापकाले शेरत इति गुहाशयाः, निहिताः स्थापिता धात्रा सप्त सप्त प्रतिप्राणिभेदम्। यानि चात्मयाजिनां विदुषां कर्माणि कर्मफलानि चाविदुषां च कर्माणि तत्साधनानि कर्मफलानि च सर्वं चैतत्परस्मादेव पुरुषात्सर्वज्ञात्प्रसूतमिति प्रकरणार्थः।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The seven prāṇas — those located in the head — spring from that very Puruṣa. And their seven flames (arciṣ) are their lustres — the illuminations of their own objects. Likewise the seven samidhs (fuel-sticks) are the seven objects; for the prāṇas are kindled by objects. The seven homas (oblations) are the cognitions of those objects — “whatever is his knowledge, that he offers as oblation” (Mahānārāyaṇa 25.1), according to another śruti. Moreover, “these seven worlds” (sapta ime lokāḥ) are the abodes of the sense-organs, in which the prāṇas move about. The phrase “the prāṇas which move in them” is a distinguishing qualifier of “the prāṇas” (named at the start of the mantra), serving to exclude the sense of prāṇa, apāna and the other vital airs. “Resting in the cave” (guhāśayāḥ): they lie in the cave — that is, in the body, or in the heart — at the time of sleep; hence they are called guhāśayāḥ. “Deposited” (nihitāḥ): established by the Creator, seven by seven, according to the distinction of each living being. And whatever rites and fruits of rites belong to the knowers who sacrifice to the Self (ātmayājin), and whatever rites, means of rites, and fruits of rites belong to the ignorant — all this is born from the supreme Puruṣa alone, the omniscient: this is the purport of the section.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>डोक्यात असणारे सात प्राण त्याच पुरुषापासून उत्पन्न होतात. आणि त्यांच्या सात अर्चि (ज्वाला) म्हणजे त्यांची तेजे — स्वतःच्या विषयांचे प्रकाशन. तसेच सात समिधा म्हणजे सात विषय; कारण विषयांमुळेच प्राण प्रदीप्त होतात. सात होम म्हणजे त्या विषयांचे ज्ञान — ‘त्याचे जे ज्ञान तेच तो होम करतो’ (महानारायण 25.1) या दुसऱ्या श्रुतीनुसार. आणि ‘सप्त इमे लोकाः’ (हे सात लोक) म्हणजे इंद्रियांची स्थाने, ज्यांच्यामध्ये प्राण संचार करतात. ‘जे प्राण त्यांच्यामध्ये संचार करतात’ हे वाक्य ‘प्राणां’चे विशेषण आहे; त्याचा उद्देश प्राण, अपान इत्यादींचा (अर्थ) वगळणे हा आहे. ‘गुहेत वास्तव्य करणारे’ (गुहाशयाः) — ते झोपेच्या वेळी गुहेत, म्हणजे शरीरात किंवा हृदयात, शयन करतात; म्हणून ते गुहाशय. ‘निहिताः’ (ठेवलेले) — धात्याने (स्रष्ट्याने) प्रत्येक प्राण्यानुसार सात-सात असे स्थापित केलेले. आणि आत्मयाजी विद्वानांची जी कर्मे व कर्मफले, तसेच अविद्वानांची जी कर्मे, त्यांची साधने व कर्मफले — हे सर्व त्या परम पुरुषापासूनच, त्या सर्वज्ञापासूनच उत्पन्न झाले आहे; हा या प्रकरणाचा अर्थ आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सप्त</span>
+    <span class="word-iast">sapta</span>
+  </div>
+  <div><span class="word-grammar">numeral adjective, indeclinable</span></div>
+  <div class="word-form">In this verse: सप्त</div>
+  <p class="word-meaning lang-en">seven</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सात</p>
+  <div class="word-usage">
+    <div class="deva">सप्त ऋषयः आकाशे प्रकाशन्ते।</div>
+    <div class="usage-iast">sapta ṛṣayaḥ ākāśe prakāśante.</div>
+    <div class="usage-meaning lang-en">The seven seers shine in the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सात ऋषी आकाशात प्रकाशतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणाः</span>
+    <span class="word-iast">prāṇāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: प्राणाः</div>
+  <p class="word-meaning lang-en">the vital airs; here, the sense-organs</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण; येथे इंद्रिये</p>
+  <div class="word-usage">
+    <div class="deva">शीर्षण्याः प्राणाः सप्त भवन्ति।</div>
+    <div class="usage-iast">śīrṣaṇyāḥ prāṇāḥ sapta bhavanti.</div>
+    <div class="usage-meaning lang-en">The prāṇas located in the head are seven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोक्यातील प्राण सात असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभवन्ति</span>
+    <span class="word-iast">prabhavanti</span>
+  </div>
+  <div><span class="word-grammar">verb, √bhū, present 3rd plural, parasmaipada</span></div>
+  <div class="word-form">In this verse: प्रभवन्ति</div>
+  <p class="word-meaning lang-en">they spring forth, originate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न होतात</p>
+  <div class="word-usage">
+    <div class="deva">नद्यः पर्वतेभ्यः प्रभवन्ति।</div>
+    <div class="usage-iast">nadyaḥ parvatebhyaḥ prabhavanti.</div>
+    <div class="usage-meaning lang-en">Rivers spring forth from the mountains.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नद्या पर्वतांपासून उगम पावतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्चिषः</span>
+    <span class="word-iast">arciṣaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative plural</span></div>
+  <div class="word-form">In this verse: सप्तार्चिषः</div>
+  <p class="word-meaning lang-en">flames, rays</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्वाला, किरणे</p>
+  <div class="word-usage">
+    <div class="deva">अग्नेः अर्चिषः ऊर्ध्वं गच्छन्ति।</div>
+    <div class="usage-iast">agneḥ arciṣaḥ ūrdhvaṃ gacchanti.</div>
+    <div class="usage-meaning lang-en">The flames of fire rise upward.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीच्या ज्वाळा वर जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समिधः</span>
+    <span class="word-iast">samidhaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  <div class="word-form">In this verse: समिधः</div>
+  <p class="word-meaning lang-en">fuel-sticks for the sacred fire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समिधा</p>
+  <div class="word-usage">
+    <div class="deva">अध्वर्युः अग्नौ समिधः आदधाति।</div>
+    <div class="usage-iast">adhvaryuḥ agnau samidhaḥ ādadhāti.</div>
+    <div class="usage-meaning lang-en">The adhvaryu lays fuel-sticks on the fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्वर्यु अग्नीत समिधा घालतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">होमाः</span>
+    <span class="word-iast">homāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: होमाः</div>
+  <p class="word-meaning lang-en">oblations, offerings into fire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होम, आहुती</p>
+  <div class="word-usage">
+    <div class="deva">होमाः देवेभ्यः दीयन्ते।</div>
+    <div class="usage-iast">homāḥ devebhyaḥ dīyante.</div>
+    <div class="usage-meaning lang-en">Oblations are offered to the gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांना होम अर्पण केले जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकाः</span>
+    <span class="word-iast">lokāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: लोकाः</div>
+  <p class="word-meaning lang-en">worlds, realms</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक</p>
+  <div class="word-usage">
+    <div class="deva">सप्त लोकाः शास्त्रेषु वर्णिताः।</div>
+    <div class="usage-iast">sapta lokāḥ śāstreṣu varṇitāḥ.</div>
+    <div class="usage-meaning lang-en">Seven worlds are described in the scriptures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्रांत सात लोकांचे वर्णन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चरन्ति</span>
+    <span class="word-iast">caranti</span>
+  </div>
+  <div><span class="word-grammar">verb, √car, present 3rd plural, parasmaipada</span></div>
+  <div class="word-form">In this verse: चरन्ति</div>
+  <p class="word-meaning lang-en">they move, roam</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संचार करतात, फिरतात</p>
+  <div class="word-usage">
+    <div class="deva">मृगाः वने चरन्ति।</div>
+    <div class="usage-iast">mṛgāḥ vane caranti.</div>
+    <div class="usage-meaning lang-en">Deer roam in the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरिणे वनात संचार करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुहाशयाः</span>
+    <span class="word-iast">guhāśayāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi), masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: गुहाशयाः</div>
+  <p class="word-meaning lang-en">resting in the cave (of the heart/body)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुहेत वास्तव्य करणारे</p>
+  <div class="word-usage">
+    <div class="deva">प्राणाः स्वापकाले गुहाशयाः भवन्ति।</div>
+    <div class="usage-iast">prāṇāḥ svāpakāle guhāśayāḥ bhavanti.</div>
+    <div class="usage-meaning lang-en">The prāṇas rest in the cave at the time of sleep.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झोपेच्या वेळी प्राण गुहेत वास्तव्य करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निहिताः</span>
+    <span class="word-iast">nihitāḥ</span>
+  </div>
+  <div><span class="word-grammar">past participle, ni+√dhā, masculine nominative plural</span></div>
+  <div class="word-form">In this verse: निहिताः</div>
+  <p class="word-meaning lang-en">placed, deposited, established</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थापित केलेले, ठेवलेले</p>
+  <div class="word-usage">
+    <div class="deva">रत्नानि कोशे निहितानि सन्ति।</div>
+    <div class="usage-iast">ratnāni kośe nihitāni santi.</div>
+    <div class="usage-meaning lang-en">The jewels lie deposited in the treasury.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रत्ने खजिन्यात ठेवलेली आहेत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara turns physiology into worship. The seven senses are flames, their objects the fuel, and every act of knowing an oblation poured into the fire of awareness — “whatever is his knowledge, that he offers.” Nothing we perceive is secular: seeing, hearing, touching are all homas. And when the senses withdraw in sleep, they rest “in the cave” — the heart — reminding us that the instruments of knowing are not the knower. The seven gates open outward by day and close inward by night; behind them abides the one Puruṣa from whom they all proceed, the silent witness of both the offering and the withdrawing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकर शरीरशास्त्राचे पूजेत रूपांतर करतात. सात इंद्रिये म्हणजे ज्वाला, त्यांचे विषय म्हणजे समिधा, आणि जाणण्याची प्रत्येक क्रिया म्हणजे जाणीवेच्या अग्नीत टाकलेली आहुती — ‘त्याचे जे ज्ञान तेच तो होम करतो.’ आपण जे काही जाणतो ते धर्मनिरपेक्ष नाही : पाहणे, ऐकणे, स्पर्श करणे हे सर्व होमच आहेत. आणि झोपेत जेव्हा इंद्रिये माघारी जातात, तेव्हा ती ‘गुहेत’ — हृदयात — विश्रांती घेतात; यावरून आठवते की जाणण्याची साधने हाच ज्ञाता नव्हे. सात द्वारे दिवसा बाहेर उघडतात आणि रात्री आत बंद होतात; त्यांच्या मागे तो एक पुरुष वास्तव्य करतो, ज्याच्यापासून ती सर्व निघतात — अर्पणाचा आणि माघारीचा दोन्हींचा मौन साक्षी.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Grammatical reader</div><div class="lang-en"><div class="trans-label">English</div><p>The mantra’s “seven … seven … seven” is anaphora with a purpose: each “sapta” governs a different domain — organs, flames, fuel, oblations, worlds. Śaṅkara respects this by treating the second “prāṇāḥ” (in “yeṣu caranti prāṇāḥ”) as a deliberate repetition (anuvāda) that narrows the first: not the five vital airs, but the seven sense-powers that “move” among their objects. His remark “prāṇāpānādi-nivṛtty-artham” is a tiny lesson in how Sanskrit repetition disambiguates.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मंत्रातील ‘सप्त … सप्त … सप्त’ हे उद्देशपूर्ण पुनरुक्ती आहे : प्रत्येक ‘सप्त’ वेगळ्या क्षेत्रावर राज्य करते — इंद्रिये, ज्वाला, समिधा, होम, लोक. शंकर याचा आदर करतात — दुसऱ्या ‘प्राणाः’ ला (‘येषु चरन्ति प्राणाः’ मधील) ते जाणीवपूर्वक पुनरुक्ती (अनुवाद) मानतात, जी पहिल्याचा अर्थ संकुचित करते : पंचप्राण नव्हेत, तर विषयांमध्ये ‘संचार’ करणाऱ्या सात इंद्रियशक्ती. त्यांची ‘प्राणापानादिनिवृत्त्यर्थम्’ ही टीप संस्कृतातील पुनरुक्ती अर्थ कसा स्पष्ट करते याचा छोटा धडा आहे.</p></div></div><div class="commentary"><div class="src">Teacher’s gloss</div><div class="lang-en"><div class="trans-label">English</div><p>A student once asked: if the senses are “born from Him,” why do they lead us outward into bondage? Śaṅkara’s answer is built into the metaphors: a flame is not blamed for burning, nor fuel for kindling it. The senses are homa — offerings. Bondage begins only when the offerer forgets he is offering and starts grasping at the flames. Knowledge offered up (“yad asya vijñānaṃ taj juhoti”) liberates; knowledge clutched binds.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एकदा एका विद्यार्थ्याने विचारले : जर इंद्रिये ‘त्याच्यापासून उत्पन्न’ होतात, तर ती आपल्याला बाहेर बंधनात का नेतात? शंकरांचे उत्तर रूपकांतच बांधलेले आहे : ज्वालेला जाळल्याबद्दल दोष दिला जात नाही, ना समिधेला ती पेटवल्याबद्दल. इंद्रिये म्हणजे होम — अर्पणे. बंधन तेव्हाच सुरू होते जेव्हा अर्पण करणारा विसरतो की तो अर्पण करत आहे आणि ज्वाळा पकडू लागतो. अर्पण केलेले ज्ञान (‘यदस्य विज्ञानं तज्जुहोति’) मुक्त करते; घट्ट धरलेले ज्ञान बांधते.</p></div></div><div class="commentary"><div class="src">Contemplative reading</div><div class="lang-en"><div class="trans-label">English</div><p>Tonight, as sleep comes, notice the withdrawing: sight folds, hearing folds, the seven flames sink back into the cave of the heart — guhāśayāḥ. The mantra calls this their nature, not their failure. Every night the senses rehearse the great withdrawal; every morning they stream out again, seven by seven, from the one Puruṣa. To watch this tide without fear is already to know the shore from which it moves.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आज रात्री, झोप येताना, हे माघारी जाणे लक्षात घ्या : दृष्टी मिटते, श्रवण मिटते, सात ज्वाला हृदयाच्या गुहेत परत जातात — गुहाशयाः. मंत्र याला त्यांचा स्वभाव म्हणतो, त्यांचे अपयश नव्हे. प्रत्येक रात्री इंद्रिये त्या महामाघारीचा सराव करतात; प्रत्येक सकाळी त्या पुन्हा वाहतात, सात-सात, त्या एका पुरुषापासून. भीती न बाळगता ही भरतीओहोटी पाहणे म्हणजेच तो किनारा जाणणे, ज्याच्यापासून ती हालते.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-29.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 2.1.7</div></a><a class="next" href="verse-31.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 2.1.9</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Muṇḍaka Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">मुण्डक उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mundaka-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
